@@ -84,4 +84,4 @@ Load it into your firewall:
 
 ---
 
-<sub>clone-DDOS is operated by AIC Ingénierie (Lyon, France).</sub>
+<sub>clone-DDOS infrastructure is maintained by AIC Ingénierie (Lyon, France).</sub>
